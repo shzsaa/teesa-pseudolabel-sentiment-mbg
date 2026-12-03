@@ -67,9 +67,3 @@ dasar penyusunan paper.
 
 Data berasal dari 11 video TikTok yang sumbernya masih beririsan antara subset.
 Karena itu, generalisasi ke video TikTok baru belum diuji secara independen.
-
-## Dokumentasi
-
-- Panduan instalasi: `docs/INSTALLER_URLS.md`
-- Panduan upload GitHub: `docs/GITHUB_UPLOAD_STEP_BY_STEP.md`
-- Ringkasan data: `data/README.md`
