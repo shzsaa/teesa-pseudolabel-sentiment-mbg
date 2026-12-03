@@ -1,0 +1,47 @@
+{
+  "status": "FINAL_RESULTS_LOCKED_AFTER_MANUAL_ADJUDICATION",
+  "authority": "User-directed final_human_label application; no AI decisions",
+  "pending_source_sha256": "4da54b289d317976fb70d6529eaa04de555d0d315db11066c6d1de904ea51c95",
+  "unchanged_original_parameter_plan_sha256": "edc9632891646f187b7fbca80a23a423b038c9b9a799843abac43800d951a4da",
+  "protocol_amendment": "Resolved pending records now follow final human labels; historical policy withholding all pending is superseded only for these adjudicated rows. New audit150 and both tests remain held out from training.",
+  "fixed_parameters": {
+    "MNB": {
+      "alpha": 0.1
+    },
+    "SVM": {
+      "C": 0.1,
+      "class_weight": "balanced",
+      "random_state": 42
+    },
+    "RF": {
+      "n_estimators": 400,
+      "max_depth": 30,
+      "min_samples_leaf": 2,
+      "class_weight": "balanced_subsample",
+      "random_state": 42
+    },
+    "tfidf": {
+      "lowercase": true,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2
+    },
+    "seed": 42,
+    "cv_folds": 5,
+    "bootstrap_replicates": 5000,
+    "eligibility_threshold": 0.4,
+    "pseudo_threshold": 0.6,
+    "high_confidence_threshold": 0.8
+  },
+  "new_hyperparameter_search": false,
+  "new_threshold_selection": false,
+  "new_model_or_scenario_selection": false,
+  "additional_test_is_evaluation_only": true,
+  "original_saved_test_results_preserved": true,
+  "audit_frozen1429_preserved": true,
+  "unresolved_final_decisions": 0,
+  "HS_status_note": "Source historical RAGU_DOSPEM unchanged; final sentiment eligibility MBG4918=EXCLUDE",
+  "repeated_test_note": "Additional test was already reported before pending adjudication; this is a mandated fixed-protocol update,not a fresh untouched confirmation test."
+}

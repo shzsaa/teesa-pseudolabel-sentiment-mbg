@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+_packages/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Private/raw data
+data/raw/
+*raw*.csv
+*raw*.xlsx
+*username*
+*uid*
+*avatar*
+
+# Temporary / logs
+*.log
+*.tmp
+~$*

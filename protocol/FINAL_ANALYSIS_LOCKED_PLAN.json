@@ -1,0 +1,57 @@
+{
+  "seed": 42,
+  "cv_folds": 5,
+  "bootstrap_replicates": 5000,
+  "eligibility_threshold": 0.4,
+  "pseudo_threshold": 0.6,
+  "high_confidence_threshold": 0.8,
+  "MNB": {
+    "alpha": 0.1
+  },
+  "SVM": {
+    "C": 0.1,
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "RF": {
+    "n_estimators": 400,
+    "max_depth": 30,
+    "min_samples_leaf": 2,
+    "class_weight": "balanced_subsample",
+    "random_state": 42
+  },
+  "tfidf": {
+    "lowercase": true,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2
+  },
+  "locked_parameters_source": "GOOGLE COLAB/TA_Teesa_FINAL_Semilabel_NB_SVM_RF_DENGAN_GAMBAR.ipynb cell18 saved tuning output",
+  "training_policy": "Keep existing human training only; quarantine ALL new audit150 IDs/text from pseudo augmentation, do not add audit labels to training; hold additional300 for evaluation only; pending HS4918/drafts/text conflicts remain withheld",
+  "conditions": [
+    "human_only",
+    "human_pseudo_current",
+    "human_pseudo_balanced",
+    "human_pseudo_high_confidence"
+  ],
+  "ablation": [
+    "A0",
+    "A1 LR only no filtering",
+    "A2 LR SGD agreement only",
+    "A3 agreement confidence>=.60",
+    "A4 eligibility<.40 agreement confidence>=.60"
+  ],
+  "selection_policy": "No retuning, no test-based rule or configuration selection. Highest-Macro-F1 pair is descriptive post-hoc McNemar only, not a deployment selection.",
+  "label_mapping_authorized_by_user": {
+    "positive": "POSITIF",
+    "negative": "NEGATIF",
+    "exclude": "EXCLUDE",
+    "e": "EXCLUDE"
+  },
+  "annotation_file_hashes": {
+    "AUDIT_PSEUDOLABEL_FINAL_150_BLIND.xlsx": "96d95a103c66038929762d57b7bcd0ace0fbf76458b3e46179c97b49e4c39024",
+    "FINAL_TEST_ADDITIONAL_BLIND.xlsx": "768cd2ce33fa77c1893861c55ffb7e8466c23946a36203ddb7c77ca9b233a9c0"
+  }
+}

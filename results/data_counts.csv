@@ -1,0 +1,23 @@
+﻿stage,count,labels
+raw,5199,
+cleaned,4987,
+relevant master,4706,
+historical human,840,"{'NEGATIF': 513, 'POSITIF': 160, 'EXCLUDE': 167}"
+historical eligibility,833,"{'VALID': 668, 'EXCLUDE': 165}"
+historical polarity,670,"{'NEGATIF': 512, 'POSITIF': 158}"
+canonical human records,850,"{'NEGATIF': 513, 'POSITIF': 160, 'EXCLUDE': 177}"
+canonical unique human,849,"{'NEGATIF': 513, 'POSITIF': 160, 'EXCLUDE': 176}"
+canonical eligibility,840,"{'VALID': 667, 'EXCLUDE': 173}"
+canonical polarity,667,"{'NEGATIF': 510, 'POSITIF': 157}"
+draft NOT FINAL,11,
+old test,100,
+current test,100,"{'NEGATIF': 53, 'EXCLUDE': 38, 'POSITIF': 9}"
+historical pool reconstructed,3637,
+canonical pool,3620,
+historical eligibility-passed,2125,
+historical pseudo final,1451,"{'POSITIF': 202, 'NEGATIF': 1249}"
+reproduced clean pseudo final,1429,"{'NEGATIF': 1232, 'POSITIF': 197}"
+blind audit,150,"{'POSITIF': 50, 'NEGATIF': 100}"
+additional test candidates,300,
+pool after additional test reservation,3320,
+reproduced eligibility-passed candidates,1964,

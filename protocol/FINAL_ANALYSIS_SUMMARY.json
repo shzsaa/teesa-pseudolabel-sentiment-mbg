@@ -1,0 +1,104 @@
+{
+  "status": "FINAL_RESULTS_LOCKED",
+  "paper_revised": false,
+  "manual_decisions_applied": 17,
+  "manual_decision_distribution": {
+    "POSITIF": 2,
+    "NEGATIF": 2,
+    "EXCLUDE": 13
+  },
+  "unresolved_final_human_labels": 0,
+  "historical_HS_RAGU_note": "Source metadata retained; MBG4918 final eligibility EXCLUDE",
+  "counts": {
+    "master": 4706,
+    "canonical_development_human": 859,
+    "canonical_all_human_registry": 1409,
+    "development_human_distribution": {
+      "NEGATIF": 512,
+      "EXCLUDE": 187,
+      "POSITIF": 160
+    },
+    "all_human_distribution": {
+      "NEGATIF": 687,
+      "EXCLUDE": 486,
+      "POSITIF": 236
+    },
+    "eligibility": 852,
+    "eligibility_distribution": {
+      "VALID": 669,
+      "EXCLUDE": 183
+    },
+    "polarity_training": 669,
+    "polarity_distribution": {
+      "NEGATIF": 510,
+      "POSITIF": 159
+    },
+    "active_unlabeled_pool": 3169,
+    "unresolved_human": 0,
+    "remaining_text_conflict_groups": 0
+  },
+  "pseudo_final_count": 1266,
+  "pseudo_final_distribution": {
+    "NEGATIF": 1112,
+    "POSITIF": 154
+  },
+  "pseudo_membership_changes": {
+    "RETAINED_RECOMPUTED": 1217,
+    "ADDED": 49,
+    "REMOVED": 49
+  },
+  "additional_test_labels_membership_changed": false,
+  "audit_statistics_changed": false,
+  "original_saved_results_changed": false,
+  "hyperparameter_search": false,
+  "new_threshold_selection": false,
+  "new_scenario_or_model_selection": false,
+  "parameters_and_thresholds": "unchanged original locked plan; adjudication protocol amendment recorded separately",
+  "validation_checks_passed": 281,
+  "notebook_sections_passed": 18,
+  "paper_revision_ready": "Yes as qualified evidence; source-video dependence,prior test inspection,audit-version difference and statistical limitations must be stated",
+  "primary_additional_results": [
+    {
+      "model": "Majority_NEGATIF",
+      "Accuracy": 0.7166666666666667,
+      "Balanced Accuracy": 0.5,
+      "Macro F1": 0.4174757281553398
+    },
+    {
+      "model": "MNB_human_only",
+      "Accuracy": 0.7166666666666667,
+      "Balanced Accuracy": 0.5622435020519836,
+      "Macro F1": 0.5572916666666666
+    },
+    {
+      "model": "SVM_human_only",
+      "Accuracy": 0.6416666666666667,
+      "Balanced Accuracy": 0.6077291381668947,
+      "Macro F1": 0.5943077285950153
+    },
+    {
+      "model": "RF_human_only",
+      "Accuracy": 0.7083333333333334,
+      "Balanced Accuracy": 0.5742134062927496,
+      "Macro F1": 0.5762284330541823
+    },
+    {
+      "model": "MNB_human_pseudo_current",
+      "Accuracy": 0.8166666666666667,
+      "Balanced Accuracy": 0.7120383036935705,
+      "Macro F1": 0.7371565113500598
+    },
+    {
+      "model": "SVM_human_pseudo_current",
+      "Accuracy": 0.6666666666666666,
+      "Balanced Accuracy": 0.6607387140902873,
+      "Macro F1": 0.6336996336996337
+    },
+    {
+      "model": "RF_human_pseudo_current",
+      "Accuracy": 0.6416666666666667,
+      "Balanced Accuracy": 0.5632694938440492,
+      "Macro F1": 0.5626748029494024
+    }
+  ]
+}
